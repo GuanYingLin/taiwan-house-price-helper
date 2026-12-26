@@ -1,0 +1,24 @@
+# 深色、淺色各一組，跟著使用者電腦或手機的設定走；重點色都是藍色系。
+# 紅／黃／綠警示色沿用 Streamlit 預設，不覆寫。
+[theme]
+showWidgetBorder = true
+
+[theme.dark]
+primaryColor = "#38BDF8"
+backgroundColor = "#111827"
+secondaryBackgroundColor = "#1F2937"
+textColor = "#F9FAFB"
+linkColor = "#38BDF8"
+borderColor = "#374151"
+dataframeBorderColor = "#374151"
+dataframeHeaderBackgroundColor = "#1F2937"
+
+[theme.light]
+primaryColor = "#0369A1"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F4F6"
+textColor = "#111827"
+linkColor = "#0369A1"
+borderColor = "#D1D5DB"
+dataframeBorderColor = "#D1D5DB"
+dataframeHeaderBackgroundColor = "#F3F4F6"

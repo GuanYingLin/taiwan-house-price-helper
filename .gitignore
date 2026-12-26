@@ -1,0 +1,13 @@
+__pycache__/
+.DS_Store
+.venv/
+.streamlit/secrets.toml
+.pytest_cache/
+# 官方原始檔有完整門牌，不放進版本控制；用 download.py 重新下載
+data/raw/
+# 清洗後的中間檔，可以用 build.py clean 重算
+data/interim/
+# 只跟自己電腦有關的設定
+local_settings.json
+.claude/
+改版截圖/
